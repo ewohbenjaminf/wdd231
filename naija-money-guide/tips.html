@@ -1,0 +1,84 @@
+
+<!DOCTYPE html>
+<html lang="en-NG">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Explore practical money management tips for Nigerians. Learn about budgeting, saving, spending wisely, debt management, and financial safety.">
+    <meta name="author" content="Naija Money Guide">
+    <meta name="theme-color" content="#14532D">
+
+    <meta property="og:title" content="Money Tips | Naija Money Guide">
+    <meta property="og:description"
+        content="Simple and practical financial education to help Nigerians make informed money decisions.">
+    <meta property="og:type" content="website">
+    <meta property="og:image" content="images/naija-money-guide-social.jpg">
+
+    <title>Money Tips | Naija Money Guide</title>
+
+    <link rel="icon" href="images/favicon.ico">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;500;600;700&family=Poppins:wght@400;500;600;700&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet" href="styles/tips.css">
+</head>
+
+<body>
+    <header class="site-header">
+        <a class="site-logo" href="index.html" aria-label="Naija Money Guide home">
+            <span aria-hidden="true">₦</span> Naija Money Guide
+        </a>
+
+        <nav class="main-navigation" aria-label="Main navigation">
+            <a href="index.html">Home</a>
+            <a href="budget.html">Budget Planner</a>
+            <a href="tips.html" aria-current="page">Money Tips</a>
+        </nav>
+    </header>
+
+    <main>
+        <section class="tips-section">
+            <div class="tips-intro">
+                <h1>Practical Money Tips</h1>
+                <p>
+                    Managing money does not have to be complicated.
+                    Explore simple, practical ideas to help you budget,
+                    save, spend wisely, and build better financial habits.
+                </p>
+            </div>
+
+            <div class="tips-filter">
+                <label for="category-filter">Filter by category:</label>
+                <select id="category-filter" name="category">
+                    <option value="all">All Categories</option>
+                </select>
+            </div>
+
+            <div id="tips-container" aria-live="polite" aria-busy="true">
+                <p>Loading money tips...</p>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <p>&copy; <span id="current-year"></span> Naija Money Guide</p>
+        <nav aria-label="Footer navigation">
+            <a href="attributions.html">Attributions</a>
+            <a href="form-action.html">Form Results</a>
+            <a href="video.html">Project Video</a>
+        </nav>
+    </footer>
+
+    <script type="module" src="scripts/tips.js"></script>
+    <script>
+        document.querySelector("#current-year").textContent =
+            new Date().getFullYear();
+    </script>
+</body>
+
+</html>

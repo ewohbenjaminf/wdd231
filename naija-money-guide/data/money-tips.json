@@ -1,0 +1,122 @@
+﻿[
+  {
+    "id": 1,
+    "category": "Budgeting",
+    "title": "Plan Your Money Before Spending",
+    "description": "Prepare a monthly budget before using your income.",
+    "action": "List your expected income and essential expenses first.",
+    "level": "Beginner"
+  },
+  {
+    "id": 2,
+    "category": "Saving",
+    "title": "Pay Yourself First",
+    "description": "Set aside a realistic amount for savings when income arrives.",
+    "action": "Choose a savings amount that does not compromise essential needs.",
+    "level": "Beginner"
+  },
+  {
+    "id": 3,
+    "category": "Spending",
+    "title": "Separate Needs from Wants",
+    "description": "Distinguish essential expenses from optional purchases.",
+    "action": "Prioritise food, housing, utilities and transportation.",
+    "level": "Beginner"
+  },
+  {
+    "id": 4,
+    "category": "Emergency Fund",
+    "title": "Build an Emergency Reserve",
+    "description": "Prepare for unexpected expenses such as repairs or urgent travel.",
+    "action": "Start with a small, affordable and consistent contribution.",
+    "level": "Intermediate"
+  },
+  {
+    "id": 5,
+    "category": "Budgeting",
+    "title": "Track Daily Expenses",
+    "description": "Record your spending to understand where your money goes.",
+    "action": "Write down purchases each day and review them weekly.",
+    "level": "Beginner"
+  },
+  {
+    "id": 6,
+    "category": "Saving",
+    "title": "Set a Savings Goal",
+    "description": "Give your savings a clear purpose and target amount.",
+    "action": "Choose a goal, estimate its cost and set a realistic timeline.",
+    "level": "Beginner"
+  },
+  {
+    "id": 7,
+    "category": "Spending",
+    "title": "Compare Prices Before Buying",
+    "description": "Compare prices and quality before making non-urgent purchases.",
+    "action": "Check at least two reliable sellers before deciding.",
+    "level": "Beginner"
+  },
+  {
+    "id": 8,
+    "category": "Debt Management",
+    "title": "Understand Your Debt",
+    "description": "Know how much you owe, the repayment dates and applicable interest.",
+    "action": "Create a list of outstanding debts and their repayment terms.",
+    "level": "Intermediate"
+  },
+  {
+    "id": 9,
+    "category": "Budgeting",
+    "title": "Plan for Irregular Income",
+    "description": "Prepare a flexible budget if your monthly earnings change.",
+    "action": "Base essential commitments on a conservative income estimate.",
+    "level": "Intermediate"
+  },
+  {
+    "id": 10,
+    "category": "Saving",
+    "title": "Automate Your Savings",
+    "description": "A regular transfer can make saving more consistent.",
+    "action": "Consider a scheduled transfer that fits your cash flow.",
+    "level": "Intermediate"
+  },
+  {
+    "id": 11,
+    "category": "Spending",
+    "title": "Avoid Impulse Purchases",
+    "description": "Give yourself time to consider purchases that are not essential.",
+    "action": "Wait 24 hours before making a non-urgent purchase.",
+    "level": "Beginner"
+  },
+  {
+    "id": 12,
+    "category": "Financial Safety",
+    "title": "Protect Your Banking Details",
+    "description": "Keep your PINs, passwords and one-time passwords private.",
+    "action": "Never share confidential banking credentials with anyone.",
+    "level": "Beginner"
+  },
+  {
+    "id": 13,
+    "category": "Financial Planning",
+    "title": "Review Your Budget Regularly",
+    "description": "Your financial priorities may change over time.",
+    "action": "Review your income and expenses at the end of each month.",
+    "level": "Intermediate"
+  },
+  {
+    "id": 14,
+    "category": "Saving",
+    "title": "Save Unexpected Income",
+    "description": "Consider allocating part of bonuses or unexpected income to financial goals.",
+    "action": "Decide how to divide extra income before spending it.",
+    "level": "Intermediate"
+  },
+  {
+    "id": 15,
+    "category": "Financial Planning",
+    "title": "Learn Before Making Financial Decisions",
+    "description": "Understand the risks, costs and conditions of financial products.",
+    "action": "Consult reliable sources and ask questions before committing money.",
+    "level": "Beginner"
+  }
+]
