@@ -26,7 +26,7 @@
     <header class="site-header">
         <a class="brand" href="index.html">Naija Money Guide</a>
         <button id="menu-toggle" aria-label="Open navigation menu"
-            aria-expanded="false" aria-controls="primary-navigation">â˜°</button>
+            aria-expanded="false" aria-controls="primary-navigation">&#8358;</button>
         <nav id="primary-navigation" aria-label="Main navigation">
             <a href="index.html">Home</a>
             <a href="budget.html" aria-current="page">Budget Planner</a>
@@ -44,22 +44,22 @@
         <section class="budget-card" aria-labelledby="budget-heading">
             <h2 id="budget-heading">Your monthly budget</h2>
             <form id="budget-form">
-                <label for="income">Monthly income (â‚¦)</label>
+                <label for="income">Monthly income (&#8358;)</label>
                 <input type="number" id="income" name="income" min="0" step="0.01" required>
 
-                <label for="food">Food and groceries (â‚¦)</label>
+                <label for="food">Food and groceries (&#8358;)</label>
                 <input type="number" id="food" name="food" min="0" step="0.01" value="0" required>
 
-                <label for="housing">Housing and utilities (â‚¦)</label>
+                <label for="housing">Housing and utilities (&#8358;)</label>
                 <input type="number" id="housing" name="housing" min="0" step="0.01" value="0" required>
 
-                <label for="transport">Transportation (â‚¦)</label>
+                <label for="transport">Transportation (&#8358;)</label>
                 <input type="number" id="transport" name="transport" min="0" step="0.01" value="0" required>
 
-                <label for="savings">Savings (â‚¦)</label>
+                <label for="savings">Savings (&#8358;)</label>
                 <input type="number" id="savings" name="savings" min="0" step="0.01" value="0" required>
 
-                <label for="other">Other expenses (â‚¦)</label>
+                <label for="other">Other expenses (&#8358;)</label>
                 <input type="number" id="other" name="other" min="0" step="0.01" value="0" required>
 
                 <button type="submit">Calculate my budget</button>
@@ -68,9 +68,9 @@
 
         <section id="budget-results" class="budget-results" aria-live="polite" hidden>
             <h2>Your budget summary</h2>
-            <p>Total income: <strong id="total-income">â‚¦0</strong></p>
-            <p>Total expenses and savings: <strong id="total-outgoing">â‚¦0</strong></p>
-            <p>Money remaining: <strong id="balance">â‚¦0</strong></p>
+            <p>Total income: <strong id="total-income">&#8358;0</strong></p>
+            <p>Total expenses and savings: <strong id="total-outgoing">&#8358;0</strong></p>
+            <p>Money remaining: <strong id="balance">&#8358;0</strong></p>
             <p id="budget-message"></p>
         </section>
     </main>
