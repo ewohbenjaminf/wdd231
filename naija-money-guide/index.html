@@ -1,0 +1,203 @@
+﻿
+<!DOCTYPE html>
+<html lang="en-NG">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description"
+        content="Naija Money Guide helps Nigerians build better budgeting, saving and everyday money management habits.">
+    <meta name="author" content="Ewoh Benjamin Friday">
+    <meta name="theme-color" content="#14532D">
+
+    <meta property="og:title" content="Naija Money Guide | Manage Your Money Better">
+    <meta property="og:description" content="Build better budgeting, saving and everyday money management habits with Naija Money Guide.">
+    <meta property="og:type" content="website">
+    <meta property="og:image" content="images/naija-money-guide-social.jpg">
+
+    <title>Naija Money Guide | Manage Your Money Better</title>
+
+    <link rel="icon" type="image/png" href="images/favicon.png">
+
+    <link rel="stylesheet" href="styles/main.css">
+    <link rel="stylesheet" href="styles/home.css">
+
+    <script type="module" src="scripts/home.js"></script>
+</head>
+
+<body>
+    <header class="site-header">
+        <div class="header-container">
+            <a class="site-logo" href="index.html">
+                <span class="logo-symbol" aria-hidden="true">â‚¦</span>
+                <span>Naija Money Guide</span>
+            </a>
+
+            <button class="menu-toggle" id="menu-toggle"
+                aria-label="Open navigation menu"
+                aria-expanded="false"
+                aria-controls="primary-navigation">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+
+            <nav class="primary-navigation" id="primary-navigation"
+                aria-label="Main navigation">
+                <a href="index.html" aria-current="page">Home</a>
+                <a href="budget.html">Budget Planner</a>
+                <a href="tips.html">Money Tips</a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero-section">
+            <div class="hero-content">
+                <p class="eyebrow">YOUR MONEY. YOUR FUTURE.</p>
+
+                <h1>Take Control of Your Money, One Step at a Time.</h1>
+
+                <p>
+                    Practical financial guidance for Nigerians.
+                    Learn to budget wisely, save consistently and make
+                    better everyday financial decisions.
+                </p>
+
+                <div class="hero-actions">
+                    <a class="primary-button" href="budget.html">
+                        Start Planning
+                    </a>
+
+                    <a class="secondary-button" href="tips.html">
+                        Explore Money Tips
+                    </a>
+                </div>
+            </div>
+
+            <div class="hero-highlight">
+                <span class="highlight-symbol" aria-hidden="true">â‚¦</span>
+                <h2>Build Better Money Habits</h2>
+                <p>Small financial decisions today can create a stronger tomorrow.</p>
+            </div>
+        </section>
+
+        <section class="features-section">
+            <div class="section-heading">
+                <p class="eyebrow">YOUR FINANCIAL TOOLKIT</p>
+                <h2>Make Your Money Work Better</h2>
+                <p>Explore tools designed to support your everyday financial decisions.</p>
+            </div>
+
+            <div class="features-grid">
+                <article class="feature-card">
+                    <span class="feature-icon" aria-hidden="true">â‚¦</span>
+                    <h3>Budget Planner</h3>
+                    <p>
+                        Organise your income and expenses.
+                        Create a practical monthly budget that works for you.
+                    </p>
+                    <a href="budget.html">Plan your budget â†’</a>
+                </article>
+
+                <article class="feature-card">
+                    <span class="feature-icon" aria-hidden="true">âœ“</span>
+                    <h3>Money Tips</h3>
+                    <p>
+                        Discover practical ideas about saving, spending,
+                        financial safety and money management.
+                    </p>
+                    <a href="tips.html">Explore money tips â†’</a>
+                </article>
+
+                <article class="feature-card">
+                    <span class="feature-icon" aria-hidden="true">â˜…</span>
+                    <h3>Financial Growth</h3>
+                    <p>
+                        Develop responsible financial habits and
+                        make informed decisions about your money.
+                    </p>
+                    <button class="text-button" id="learn-more-button">
+                        Learn more
+                    </button>
+                </article>
+            </div>
+        </section>
+
+        <section class="encouragement-section">
+            <div>
+                <p class="eyebrow">START WHERE YOU ARE</p>
+                <h2>Your financial journey starts with one good decision.</h2>
+                <p>
+                    Take a moment to understand your finances and
+                    make a plan for your next financial goal.
+                </p>
+            </div>
+
+            <a class="primary-button" href="budget.html">
+                Create Your Budget
+            </a>
+        </section>
+    </main>
+
+    <dialog id="information-modal" aria-labelledby="modal-title">
+        <div class="modal-content">
+            <button class="modal-close" id="modal-close"
+                aria-label="Close dialog">&times;</button>
+
+            <h2 id="modal-title">Grow Your Financial Knowledge</h2>
+
+            <p>
+                Financial growth begins with understanding your income,
+                managing expenses, building savings and making informed
+                financial decisions.
+            </p>
+
+            <a class="primary-button" href="tips.html">Read Money Tips</a>
+        </div>
+    </dialog>
+
+
+    <section class="goals-section" aria-labelledby="goals-heading">
+        <h2 id="goals-heading">Share Your Financial Goals</h2>
+        <p>Tell us about your financial goals and take the first step towards better money management.</p>
+
+        <form action="form-action.html" method="get" class="goals-form">
+            <label for="name">Your name</label>
+            <input type="text" id="name" name="name" required>
+
+            <label for="email">Email address</label>
+            <input type="email" id="email" name="email" required>
+
+            <label for="goal">What is your main financial goal?</label>
+            <select id="goal" name="goal" required>
+                <option value="">Select a goal</option>
+                <option value="Saving money">Saving money</option>
+                <option value="Managing expenses">Managing expenses</option>
+                <option value="Starting a business">Starting a business</option>
+                <option value="Reducing debt">Reducing debt</option>
+                <option value="Investing">Investing</option>
+            </select>
+
+            <label for="message">Tell us more (optional)</label>
+            <textarea id="message" name="message" rows="4"></textarea>
+
+            <button type="submit">Submit My Financial Goals</button>
+        </form>
+    </section>
+
+
+    <footer class="site-footer">
+        <p>&copy; <span id="current-year"></span> Naija Money Guide.</p>
+        <p>Practical financial education for Nigerians.</p>
+
+        <nav aria-label="Footer navigation">
+            <a href="attributions.html">Attributions</a>
+            <a href="video.html">Project Video</a>
+        </nav>
+    </footer>
+</body>
+
+</html>
+

@@ -1,0 +1,57 @@
+
+.submission-page {
+    width: min(900px, 92%);
+    min-height: 65vh;
+    margin: 0 auto;
+    padding: 4rem 0;
+    display: grid;
+    place-items: center;
+}
+
+.submission-card {
+    width: 100%;
+    padding: 2rem;
+    background: #fff;
+    border: 1px solid #e3dfd2;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgb(0 0 0 / 7%);
+}
+
+.submission-card h1 {
+    color: #174b35;
+}
+
+.submission-card #submission-details {
+    margin: 1.5rem 0;
+    padding: 1rem;
+    background: #f5f3eb;
+    border-radius: 8px;
+}
+
+.submission-card #submission-details p {
+    padding: 0.5rem 0;
+    border-bottom: 1px solid #ddd;
+    overflow-wrap: anywhere;
+}
+
+.return-link {
+    display: inline-block;
+    margin-top: 1rem;
+    padding: 0.8rem 1.2rem;
+    border-radius: 6px;
+    background: #174b35;
+    color: #fff;
+    text-decoration: none;
+    font-weight: 700;
+}
+
+.return-link:hover {
+    background: #103725;
+}
+
+@media (min-width: 700px) {
+    .submission-card {
+        padding: 3rem;
+    }
+}
+

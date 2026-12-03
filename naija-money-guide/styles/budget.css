@@ -1,0 +1,97 @@
+
+.budget-page {
+    width: min(1100px, 92%);
+    margin: 0 auto;
+    padding: 3rem 0;
+}
+
+.page-intro {
+    max-width: 750px;
+    margin: 0 auto 2rem;
+    text-align: center;
+}
+
+.eyebrow {
+    color: #a87916;
+    font-weight: 700;
+    letter-spacing: 0.12em;
+}
+
+.budget-card,
+.budget-results {
+    max-width: 650px;
+    margin: 2rem auto;
+    padding: 2rem;
+    background: #fff;
+    border: 1px solid #e3dfd2;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgb(0 0 0 / 7%);
+}
+
+.budget-card h2,
+.budget-results h2 {
+    margin-top: 0;
+    color: #174b35;
+}
+
+#budget-form {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 0.75rem;
+}
+
+#budget-form label {
+    margin-top: 0.5rem;
+    font-weight: 600;
+}
+
+#budget-form input {
+    width: 100%;
+    min-height: 44px;
+    padding: 0.7rem;
+    border: 1px solid #999;
+    border-radius: 6px;
+    font: inherit;
+}
+
+#budget-form input:focus {
+    outline: 3px solid #d7ad45;
+    outline-offset: 2px;
+}
+
+#budget-form button {
+    margin-top: 1rem;
+    min-height: 48px;
+    padding: 0.8rem 1.2rem;
+    border: 0;
+    border-radius: 6px;
+    background: #174b35;
+    color: #fff;
+    font: inherit;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+#budget-form button:hover {
+    background: #103725;
+}
+
+.budget-results {
+    border-left: 5px solid #d7ad45;
+}
+
+.budget-results p {
+    padding: 0.5rem 0;
+    border-bottom: 1px solid #e3dfd2;
+}
+
+@media (min-width: 700px) {
+    .budget-page {
+        padding: 4rem 0;
+    }
+
+    .budget-card,
+    .budget-results {
+        padding: 2.5rem;
+    }
+}

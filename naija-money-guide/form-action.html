@@ -1,0 +1,56 @@
+﻿
+<!DOCTYPE html>
+<html lang="en-NG">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description" content="View your submitted Naija Money Guide financial goals.">
+    <meta name="author" content="Ewoh Benjamin Friday">
+
+    <meta property="og:title" content="Submission Results | Naija Money Guide">
+    <meta property="og:description" content="Review your submitted financial goals with Naija Money Guide.">
+    <meta property="og:type" content="website">
+    <meta property="og:image" content="images/naija-money-guide-social.jpg">
+
+    <title>Submission Results | Naija Money Guide</title>
+
+    <link rel="icon" type="image/png" href="images/favicon.png">
+
+    <link rel="stylesheet" href="styles/main.css">
+    <link rel="stylesheet" href="styles/form-action.css">
+
+    <script type="module" src="scripts/form-action.js"></script>
+</head>
+<body>
+    <header class="site-header">
+        <a class="brand" href="index.html">Naija Money Guide</a>
+        <button id="menu-toggle" aria-label="Open navigation menu"
+            aria-expanded="false" aria-controls="primary-navigation">â˜°</button>
+        <nav id="primary-navigation" aria-label="Main navigation">
+            <a href="index.html">Home</a>
+            <a href="budget.html">Budget Planner</a>
+            <a href="tips.html">Money Tips</a>
+        </nav>
+    </header>
+
+    <main class="submission-page">
+        <section class="submission-card">
+            <p class="eyebrow">YOUR FINANCIAL JOURNEY</p>
+            <h1>Thank You for Sharing Your Goals!</h1>
+            <p>Here is the information you submitted:</p>
+            <div id="submission-details" aria-live="polite">
+                <p>Loading your submission...</p>
+            </div>
+            <a class="return-link" href="index.html">Return to Home</a>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <p>&copy; <span id="current-year"></span> Naija Money Guide</p>
+        <a href="attributions.html">Attributions</a>
+        <a href="video.html">Project Video</a>
+    </footer>
+</body>
+</html>
+

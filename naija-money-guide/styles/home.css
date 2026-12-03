@@ -1,0 +1,438 @@
+
+/* Naija Money Guide - Homepage */
+
+:root {
+    --home-green: #14532D;
+    --home-dark-green: #0B3620;
+    --home-gold: #D4A017;
+    --home-cream: #FFFDF5;
+    --home-white: #FFFFFF;
+    --home-text: #26332B;
+    --home-muted: #59665E;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    background: var(--home-cream);
+    color: var(--home-text);
+    font-family: Arial, Helvetica, sans-serif;
+    line-height: 1.6;
+}
+
+a {
+    color: inherit;
+}
+
+.site-header {
+    background: var(--home-white);
+    border-bottom: 3px solid var(--home-gold);
+}
+
+.header-container {
+    width: min(1100px, 92%);
+    min-height: 76px;
+    margin: 0 auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1rem;
+}
+
+.site-logo {
+    display: flex;
+    align-items: center;
+    gap: 0.65rem;
+    color: var(--home-green);
+    font-size: 1.2rem;
+    font-weight: 800;
+    text-decoration: none;
+}
+
+.logo-symbol,
+.highlight-symbol {
+    display: grid;
+    place-items: center;
+    background: var(--home-gold);
+    color: var(--home-dark-green);
+    border-radius: 50%;
+    font-weight: 800;
+}
+
+.logo-symbol {
+    width: 38px;
+    height: 38px;
+}
+
+.primary-navigation {
+    display: flex;
+    align-items: center;
+    gap: 1.5rem;
+}
+
+.primary-navigation a {
+    color: var(--home-green);
+    font-weight: 700;
+    text-decoration: none;
+    padding: 0.5rem 0;
+}
+
+.primary-navigation a:hover,
+.primary-navigation a[aria-current="page"] {
+    color: #8A5B00;
+    border-bottom: 2px solid var(--home-gold);
+}
+
+.menu-toggle {
+    display: none;
+    background: transparent;
+    border: 0;
+    cursor: pointer;
+    padding: 0.5rem;
+}
+
+.menu-toggle span {
+    display: block;
+    width: 27px;
+    height: 3px;
+    margin: 5px 0;
+    background: var(--home-green);
+    border-radius: 3px;
+}
+
+.hero-section {
+    width: min(1100px, 92%);
+    margin: 3rem auto;
+    padding: clamp(2rem, 5vw, 4.5rem);
+    display: grid;
+    grid-template-columns: 1.5fr 1fr;
+    align-items: center;
+    gap: 2rem;
+    background: var(--home-green);
+    color: var(--home-white);
+    border-radius: 18px;
+}
+
+.eyebrow {
+    color: var(--home-gold);
+    font-size: 0.82rem;
+    font-weight: 800;
+    letter-spacing: 0.13em;
+}
+
+.hero-content h1 {
+    max-width: 650px;
+    margin: 0.5rem 0 1rem;
+    font-size: clamp(2rem, 5vw, 3.6rem);
+    line-height: 1.15;
+}
+
+.hero-content > p:not(.eyebrow) {
+    max-width: 600px;
+    color: #F0F5F0;
+}
+
+.hero-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1rem;
+    margin-top: 1.7rem;
+}
+
+.primary-button,
+.secondary-button {
+    display: inline-block;
+    padding: 0.8rem 1.2rem;
+    border-radius: 7px;
+    font-weight: 800;
+    text-align: center;
+    text-decoration: none;
+    cursor: pointer;
+}
+
+.primary-button {
+    background: var(--home-gold);
+    color: var(--home-dark-green);
+    border: 2px solid var(--home-gold);
+}
+
+.secondary-button {
+    color: var(--home-white);
+    border: 2px solid var(--home-white);
+}
+
+.primary-button:hover,
+.secondary-button:hover {
+    filter: brightness(1.08);
+}
+
+.hero-highlight {
+    padding: 2rem;
+    background: var(--home-cream);
+    color: var(--home-green);
+    border-radius: 14px;
+    text-align: center;
+}
+
+.highlight-symbol {
+    width: 75px;
+    height: 75px;
+    margin: 0 auto 1rem;
+    font-size: 2.5rem;
+}
+
+.hero-highlight h2 {
+    margin-bottom: 0.5rem;
+}
+
+.hero-highlight p {
+    color: var(--home-muted);
+}
+
+.features-section {
+    width: min(1100px, 92%);
+    margin: 4rem auto;
+}
+
+.section-heading {
+    max-width: 650px;
+    margin: 0 auto 2rem;
+    text-align: center;
+}
+
+.section-heading h2,
+.encouragement-section h2 {
+    color: var(--home-green);
+    font-size: clamp(1.7rem, 4vw, 2.5rem);
+    line-height: 1.2;
+}
+
+.section-heading > p:last-child {
+    color: var(--home-muted);
+}
+
+.features-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1.5rem;
+}
+
+.feature-card {
+    padding: 1.7rem;
+    background: var(--home-white);
+    border: 1px solid #E4E9E2;
+    border-top: 4px solid var(--home-gold);
+    border-radius: 12px;
+    box-shadow: 0 5px 16px rgb(0 0 0 / 5%);
+}
+
+.feature-icon {
+    display: grid;
+    place-items: center;
+    width: 48px;
+    height: 48px;
+    background: #F8EAC2;
+    color: var(--home-green);
+    border-radius: 50%;
+    font-size: 1.5rem;
+    font-weight: 800;
+}
+
+.feature-card h3 {
+    color: var(--home-green);
+}
+
+.feature-card p {
+    color: var(--home-muted);
+}
+
+.feature-card a,
+.text-button {
+    color: #14532D;
+    font-weight: 800;
+}
+
+.text-button {
+    padding: 0;
+    background: transparent;
+    border: 0;
+    font: inherit;
+    cursor: pointer;
+    text-decoration: underline;
+}
+
+.encouragement-section {
+    width: min(1100px, 92%);
+    margin: 4rem auto;
+    padding: 2rem;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 2rem;
+    background: #F5EBCF;
+    border-radius: 14px;
+}
+
+.encouragement-section > div {
+    max-width: 650px;
+}
+
+.site-footer {
+    padding: 2rem 1rem;
+    background: var(--home-dark-green);
+    color: var(--home-white);
+    text-align: center;
+}
+
+.site-footer nav {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 1.5rem;
+}
+
+.site-footer a {
+    color: #F6D77A;
+}
+
+#information-modal {
+    width: min(480px, 90%);
+    padding: 2rem;
+    border: 2px solid var(--home-gold);
+    border-radius: 14px;
+}
+
+#information-modal::backdrop {
+    background: rgb(0 0 0 / 65%);
+}
+
+.modal-content {
+    position: relative;
+}
+
+.modal-content h2 {
+    color: var(--home-green);
+}
+
+.modal-close {
+    position: absolute;
+    top: -1.5rem;
+    right: -1rem;
+    border: 0;
+    background: transparent;
+    color: var(--home-green);
+    font-size: 2rem;
+    cursor: pointer;
+}
+
+@media (max-width: 700px) {
+    .header-container {
+        position: relative;
+        flex-wrap: wrap;
+        padding: 0.8rem 0;
+    }
+
+    .menu-toggle {
+        display: block;
+    }
+
+    .primary-navigation {
+        display: none;
+        width: 100%;
+        flex-direction: column;
+        align-items: stretch;
+        gap: 0;
+        padding: 0.5rem 0;
+    }
+
+    .primary-navigation.is-open {
+        display: flex;
+    }
+
+    .primary-navigation a {
+        padding: 0.8rem;
+    }
+
+    .hero-section {
+        grid-template-columns: 1fr;
+        margin: 1.5rem auto;
+    }
+
+    .features-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .encouragement-section {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .hero-actions {
+        flex-direction: column;
+    }
+
+    .hero-actions a {
+        width: 100%;
+    }
+}
+
+
+.goals-section {
+    width: min(900px, 92%);
+    margin: 3rem auto;
+    padding: 2rem;
+    background: #fff;
+    border: 1px solid #e3dfd2;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgb(0 0 0 / 7%);
+}
+
+.goals-section h2 {
+    color: #174b35;
+}
+
+.goals-form {
+    display: grid;
+    gap: 0.8rem;
+    margin-top: 1.5rem;
+}
+
+.goals-form label {
+    font-weight: 600;
+}
+
+.goals-form input,
+.goals-form select,
+.goals-form textarea {
+    width: 100%;
+    min-height: 44px;
+    padding: 0.7rem;
+    border: 1px solid #999;
+    border-radius: 6px;
+    font: inherit;
+}
+
+.goals-form button {
+    min-height: 48px;
+    padding: 0.8rem 1.2rem;
+    border: 0;
+    border-radius: 6px;
+    background: #174b35;
+    color: #fff;
+    font: inherit;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+.goals-form button:hover {
+    background: #103725;
+}
+
+@media (min-width: 700px) {
+    .goals-section {
+        padding: 2.5rem;
+    }
+}
