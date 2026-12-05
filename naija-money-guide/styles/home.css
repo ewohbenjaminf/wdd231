@@ -11,16 +11,9 @@
     --home-muted: #59665E;
 }
 
-* {
-    box-sizing: border-box;
-}
-
 body {
-    margin: 0;
     background: var(--home-cream);
     color: var(--home-text);
-    font-family: var(--body-font);
-    line-height: 1.6;
 }
 
 a {
